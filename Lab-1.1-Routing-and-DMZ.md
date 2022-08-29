@@ -17,3 +17,12 @@ nmtui (for network connection)
 
 **configure, commit, save**
 
+set system host-name fw1-remy
+
+show interfaces
+
+delete interfaces ethernet eth0 address dhcp
+
+set interfaces ethernet eth0 description SEC350-WAN
+
+set interfaces ethernet eth0 address 10.0.17.116/24
