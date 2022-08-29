@@ -13,6 +13,7 @@ su - remy
 nmtui (for network connection)
 
 
-## **Debian Linux (FW01):**
+## **Debian Linux VYOS (FW01):**
 
 **configure, commit, save**
+
