@@ -13,6 +13,6 @@ su - remy
 nmtui (for network connection)
 
 
-**Debian Linux (FW01):**
+## **Debian Linux (FW01):**
 
-configure, commit, save
+****configure, commit, save
