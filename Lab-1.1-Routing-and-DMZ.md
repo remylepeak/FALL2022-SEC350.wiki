@@ -1,4 +1,4 @@
-**Ubuntu Linux Setup commands (RW01):**
+# **Ubuntu Linux Setup commands (RW01):**
 
 sudo adduser remy
 
@@ -15,4 +15,4 @@ nmtui (for network connection)
 
 **Debian Linux (FW01):**
 
-d
+configure, commit, save
