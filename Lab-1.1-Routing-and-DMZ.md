@@ -1,3 +1,5 @@
+# Make sure all the VM's you need are turned on before trying to configure firewall settings....
+
 ## **Ubuntu Linux Setup commands (RW01):**
 
 sudo adduser remy
