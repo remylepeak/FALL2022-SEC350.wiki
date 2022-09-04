@@ -39,6 +39,8 @@ Systemctl stop rsyslog
 Systemctl restart rsyslog
 
 
+***
+
 Sudo nano /etc/rsyslog.conf, then make sure to uncomment the 4 # in total
 
 #Provides UDP syslog reception
@@ -52,6 +54,8 @@ Sudo nano /etc/rsyslog.conf, then make sure to uncomment the 4 # in total
 #$ModLoad imtcp
 
 #$InputTCPServerRun 514
+
+***
 
 
 The command to check to see if rsyslog is listening
