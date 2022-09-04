@@ -1,5 +1,3 @@
-# Make sure to actually turn the FW01 firewall on before trying to configure firewall settings....
-
 ## **Ubuntu Linux Setup commands (RW01):**
 
 sudo adduser remy
