@@ -1,7 +1,9 @@
-# d
+## Additional VYOS commands:
+
+- set system syslog host 172.16.50.5 facility authpriv level info
 
 
-## SSH Authentication
+## SSH Authentication:
 
 - Must configure a proper username and password along with working VM
 - If you want to configure your own keys:
@@ -19,3 +21,8 @@ echo public_key_string >> ~/.ssh/authorized_keys
 ssh username@remote_host
 
 - Process may already be configured and can just ssh username@remote_host alternatively
+
+## Additional Rsyslog commands:
+
+- nano /etc/rsyslog.conf
+-
