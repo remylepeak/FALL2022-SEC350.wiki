@@ -23,6 +23,7 @@ systemctl enable wazuh-agent
 
 systemctl start wazuh-agent
 
+/var/ossec/etc
 
 ## **Log02:**
 
