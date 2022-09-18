@@ -25,6 +25,8 @@ systemctl start wazuh-agent
 
 /var/ossec/etc
 
+/var/ossec/etc/ossec.conf
+
 ## **Log02:**
 
 - Remember Log02 will be moved from the DMZ to LAN
