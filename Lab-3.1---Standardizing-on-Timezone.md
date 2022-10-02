@@ -5,6 +5,7 @@
 - Command to provide detailed timestamp by commenting out high precision timestamps
 - **The command to comment slightly differs in different OS, like Ubuntu vs Centos**
 
+
 sudo nano /etc/rsyslog.conf
 
 - Command to show logs are working and receiving entries
@@ -12,5 +13,3 @@ sudo nano /etc/rsyslog.conf
 logger -t test whattimeisit
 
 sudo cat /var/log/syslog | grep whatimeisit
-
--
