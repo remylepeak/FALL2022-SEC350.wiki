@@ -4,6 +4,10 @@ delete interfaces ethernet eth0 address dhcp
 
 set interfaces ethernet eth0 description SEC350-WAN
 
+set interfaces ethernet eth1 description SEC350-DMZ
+
+set interfaces ethernet eth2 description SEC350-LAN
+
 set interfaces ethernet eth0 address 10.0.17.116/24
 
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
