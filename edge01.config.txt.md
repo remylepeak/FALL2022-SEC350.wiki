@@ -65,3 +65,18 @@ set zone-policy zone WAN from DMZ firewall name 'DMZ-to-WAN'
 set zone-policy zone WAN from LAN firewall name 'LAN-to-WAN'
 
 set zone-policy zone WAN interface 'eth0'
+
+set service ssh listen-address '172.16.150.2'
+
+set service ssh loglevel 'verbose'
+
+set service dns forwarding allow-from '172.16.50.0/29'
+
+set service dns forwarding allow-from '172.16.150.0/24'
+
+set service dns forwarding listen-address '172.16.50.2'
+
+set service dns forwarding listen-address '172.16.150.2'
+
+set service dns forwarding system
+
