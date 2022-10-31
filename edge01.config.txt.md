@@ -1,7 +1,5 @@
 set system host-name fw1-remy
 
-show interfaces
-
 delete interfaces ethernet eth0 address dhcp
 
 set interfaces ethernet eth0 description SEC350-WAN
@@ -49,3 +47,21 @@ set nat source rule 20 outbound-interface eth0
 set nat source rule 20 source address 172.16.200.0/28
 
 set nat source rule 20 translation address masquerade
+
+set zone-policy zone DMZ from LAN firewall name 'LAN-to-DMZ'
+
+set zone-policy zone DMZ from WAN firewall name 'WAN-to-DMZ'
+
+set zone-policy zone DMZ interface 'eth1'
+
+set zone-policy zone LAN from DMZ firewall name 'DMZ-to-LAN'
+
+set zone-policy zone LAN from WAN firewall name 'WAN-to-LAN'
+
+set zone-policy zone LAN interface 'eth2'
+
+set zone-policy zone WAN from DMZ firewall name 'DMZ-to-WAN'
+
+set zone-policy zone WAN from LAN firewall name 'LAN-to-WAN'
+
+set zone-policy zone WAN interface 'eth0'
