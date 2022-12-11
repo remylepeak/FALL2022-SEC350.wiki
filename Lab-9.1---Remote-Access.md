@@ -70,7 +70,11 @@ set interfaces wireguard wg0 port 51820
 
 ## **RDP: **
 
-- 
+- enable RDP by using Server Manager
+- In Remote desktop settings under Local Settings, click disabled. Unless it is already enabled
+- In system properties, go to Remote section Desktop section and find Allow remote connections
+- Once this is applied and refreshed, RDP should work
 
+![image](https://user-images.githubusercontent.com/60207108/206930360-6799c189-8d1c-4807-80c6-03fb98c5db58.png)
 
 ***
