@@ -4,13 +4,5 @@
 
 
 
-![image](https://user-images.githubusercontent.com/60207108/206888196-241b17db-2b20-48b2-9395-425b33016b6d.png)
-
-
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/60207108/206888894-e180a04e-993e-4b16-85b3-f0583fc221db.png)
 
