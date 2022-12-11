@@ -4,8 +4,7 @@
 
 
 
-
-![image](https://user-images.githubusercontent.com/60207108/206885876-bcfd556d-b269-4d5a-85b6-11a77530b3e7.png)
+![image](https://user-images.githubusercontent.com/60207108/206888196-241b17db-2b20-48b2-9395-425b33016b6d.png)
 
 
 
