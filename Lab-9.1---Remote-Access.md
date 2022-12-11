@@ -1,4 +1,4 @@
-## **Install Wireguard: **
+## **Install Wireguard:**
 
 [WireGuard](https://www.wireguard.com/install/)
 
