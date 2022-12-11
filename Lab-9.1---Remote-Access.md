@@ -25,7 +25,7 @@ set interfaces wireguard wg0 port 51820
 
 ![image](https://user-images.githubusercontent.com/60207108/206888894-e180a04e-993e-4b16-85b3-f0583fc221db.png)
 
-- Use putty to copy the keys back and forth without typing 
+- **Use putty to copy the keys back and forth without typing **
 
 ***
 
