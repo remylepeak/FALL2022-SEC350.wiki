@@ -30,5 +30,13 @@ set interfaces wireguard wg0 port 51820
 ***
 
 
-## **Additional Firewall Commands: **
+## **Additional Firewall Commands:**
 
+
+### VPN-to-LAN
+
+### LAN-to-VPN
+
+### VPN Zone
+
+### FW-MGMT Firewall LAN-to-MGMT
