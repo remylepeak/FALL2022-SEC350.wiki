@@ -16,12 +16,19 @@ run generate pki wireguard key-pair install interface wg0
 
 set interfaces wireguard wg0 address 10.0.99.1/24
 
-set interfaces wireguard wg0 peer [hostname] allowed-ips 10.0.99.100/32
+set interfaces wireguard wg0 peer traveler-remy allowed-ips 10.0.99.100/32
 
-set interfaces wireguard wg0 peer [PEER-HOSTNAME] public-key [PEER-PUBKEY]
+set interfaces wireguard wg0 peer traveler-remy public-key "PEER-PUBKEY"
 
 set interfaces wireguard wg0 port 51820
 
 
 ![image](https://user-images.githubusercontent.com/60207108/206888894-e180a04e-993e-4b16-85b3-f0583fc221db.png)
+
+- Use putty to copy the keys back and forth without typing 
+
+***
+
+
+## **Additional Firewall Commands: **
 
