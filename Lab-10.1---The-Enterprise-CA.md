@@ -24,7 +24,9 @@
 - this will allow CA management from mgmt01 
 ![image](https://user-images.githubusercontent.com/60207108/206959941-282a725a-a4d1-4487-8ec5-d2ae307624fc.png)
 
-- 
+- this will allow 443 connection (TCP) on the LAN-to-DMZ firewall
+![image](https://user-images.githubusercontent.com/60207108/206960626-85ede6fa-9c6e-4af0-86cc-08ee8cd54222.png)
+
 
 ### Wks01
 
@@ -42,26 +44,39 @@
 - will add more firewall rules shortly
 
 
-### Rocky Linux
-
-- 
-
-
 ## **Linux CA:**
 
 - this certificate should have the following
-COUNTRY    "US"
-PROVINCE   "Vermont"
-CITY       "Burlington"
-ORG        "Champlain College"
-EMAIL      "admin@sec350.net"
-OU         "SEC350"
+- COUNTRY    "US"
+- PROVINCE   "Vermont"
+- CITY       "Burlington"
+- ORG        "Champlain College"
+- EMAIL      "admin@sec350.net"
+- OU         "SEC350"
 
+- these commands will install rsa
 
+sudo yum install epel-release
+
+sudo yum install easy-rsa
 
 ## **NGINX:**
 
-- 
+- this command will create the key on nginx
 
+openssl req -new -newkey rsa:2048 -nodes -keyout [SERVERNAME].key -out [SERVERNAME].csr
 
+- transfer the csr to nginx and sign the certificate
+
+cd ~/easy-rsa
+
+./easyrsa import-req /tmp/[FILENAME].req [SERVERNAME]
+
+- will have a successful output
+
+./easyrsa sign-req server [SERVERNAME]
+
+- the filepath needs to be specified for the file output
+
+/home/[NAMEDSUDOUSER]/easy-rsa/pki/issued/[SERVERNAME].crt
 
