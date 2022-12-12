@@ -21,8 +21,10 @@
 - this will join WKS01 to the domain
 ![image](https://user-images.githubusercontent.com/60207108/206958813-1cbb93c4-9539-48ea-b959-29b9246b4df5.png)
 
-- 
+- this will allow CA management from mgmt01 
+![image](https://user-images.githubusercontent.com/60207108/206959941-282a725a-a4d1-4487-8ec5-d2ae307624fc.png)
 
+- 
 
 ### Wks01
 
@@ -47,7 +49,14 @@
 
 ## **Linux CA:**
 
-- 
+- this certificate should have the following
+COUNTRY    "US"
+PROVINCE   "Vermont"
+CITY       "Burlington"
+ORG        "Champlain College"
+EMAIL      "admin@sec350.net"
+OU         "SEC350"
+
 
 
 ## **NGINX:**
