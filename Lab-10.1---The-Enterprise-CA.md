@@ -2,6 +2,8 @@
 
 ### Configuring mgmt02
 
+- this will be done in server manager
+- 
 
 ### Configuring Records
 
