@@ -1,4 +1,4 @@
-Overview:
+## Overview:
 
 The goal of this Lab document is to detail the steps to installing Sysmon for Windows on a VM related to the MGMT system. This is part of the Sysinternals software package, which hosts a number of tools that can enhance and enrich your logs on whichever server is chosen. We will just install Sysmon and don’t need the full Sysinternals package. Alternatively, are many other tools to view logs with besides Wazuh, and can download the full package to achieve this. 
 
@@ -6,9 +6,10 @@ There will be links to all of the URLs used in the Lab at in Useful Documentatio
 
 Here, Sysmon will be integrated into a Wazuh server through a client in order to view the logs in Wazuh. 
 
-Integration:
+## Integration:
 
-Download Sysmon
+### Download Sysmon
+
 Start by downloading Sysmon
 Must use a specific sysconfig.xml file for specific alerts, shown in Useful Documentation:
 Sysconfig.xml will be stored in Desktop for easy access?
@@ -19,7 +20,8 @@ Sysmon64.exe -accepteula -i C:\Users\remy\Desktop\sysconfig.xml
 If done correctly,  Sysmon will be installed and started
 All run in PowerShell
 
-Wazuh Client Configuration
+## Wazuh Client Configuration
+
 The agent being used is mgmt02 
 Configure the agent file in order to monitor the Sysmon logs
 This is located in the following directory
@@ -56,7 +58,7 @@ Should be high priority level events
 
 
 
-Useful Documentation:
+## Useful Documentation:
 
 The link to download Sysmon
 https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon
@@ -100,7 +102,7 @@ Sysconfig.xml
 Interesting “cheat sheet” that just shows more integration of your logs with Sysmon
 https://static1.squarespace.com/static/552092d5e4b0661088167e5c/t/5d5588b51fd81f0001471db4/1565886646582/Windows+Sysmon+Logging+Cheat+Sheet_Aug_2019.pdf
 
-Comments:
+## Comments:
 
 Initially, I had trouble with the Wazuh agent and getting the Sysmon logs to actually show up. One way to resolve issues is to use the commands to restart agents, therefore, apply the changes by restating them.
 
