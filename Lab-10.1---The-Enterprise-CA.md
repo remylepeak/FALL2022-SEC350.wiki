@@ -15,29 +15,44 @@
 - In general add  new host (AAA) and then reverse lookup zones (PTR)
 - specify the firewalls for each address as well
 
+### Firewall configuration
+
+- firewall commands that will be added to LAN-to-MGMT
+- this will join WKS01 to the domain
+![image](https://user-images.githubusercontent.com/60207108/206958813-1cbb93c4-9539-48ea-b959-29b9246b4df5.png)
+
+- 
+
+
 ### Wks01
 
 - this needs to be joined to the domain
-- firewall commands that will be added to LAN-to-MGMT
-![image](https://user-images.githubusercontent.com/60207108/206958813-1cbb93c4-9539-48ea-b959-29b9246b4df5.png)
 
-- once this rule is added, go to Wks01 and point to the new DNS
+- once the firewall rule is added, go to Wks01 and point to the new DNS
 - go to the control panel, navigate to the system settings and change the domain to remy.local
 
 
 ## **CA:**
 
+- configure the CA VM Cent0s
+- has an IP address of 172.16.200.12/28, called ca-remy
+- add a sudo user and the DNS after changing the root password
+- will add more firewall rules shortly
+
 
 ### Rocky Linux
 
-
-### Firewall configuration
+- 
 
 
 ## **Linux CA:**
 
+- 
+
 
 ## **NGINX:**
 
+- 
 
-## **Wks01:**
+
+
