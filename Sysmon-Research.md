@@ -20,7 +20,7 @@ Sysmon64.exe -accepteula -i C:\Users\remy\Desktop\sysconfig.xml
 If done correctly,  Sysmon will be installed and started
 All run in PowerShell
 
-## Wazuh Client Configuration
+### Wazuh Client Configuration
 
 The agent being used is mgmt02 
 Configure the agent file in order to monitor the Sysmon logs
@@ -40,7 +40,7 @@ There is a way to access these logs, actually, this is done locally through the 
 Then navigate to logs finally to see the logs showing that Powershell is being run
 This is because Powershell was used to configure the agent
 
-Wazuh Manager Configuration
+### Wazuh Manager Configuration
 Will need to add a rule to the Wazuh Manager
 Add the following under rules, then restart the agent
 	
